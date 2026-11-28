@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 504" width="840" height="504" role="img" aria-label="Terminal: kubectl get deployments in namespace shawaf. Running: gapscan, themuslimapp, interior-design-app, interview-prep-in-60, eval-track-tool, online-book-lib, smart-bookmark-chrome. Private builds: aqarcube, quranhfz, lab2space, safe-scanner. Curiosity: always running.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" width="840" height="480" role="img" aria-label="Terminal: kubectl get deployments in namespace shawaf. Running: gapscan, themuslimapp, interior-design-app, interview-prep-in-60, eval-track-tool, online-book-lib, smart-bookmark-chrome. Private builds: aqarcube, quranhfz, safe-scanner. Curiosity: always running.">
   <defs>
     <style>
       text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 13px; }
@@ -13,7 +13,7 @@
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="839" height="503" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="839" height="479" rx="12" fill="#0d1117" stroke="#30363d"/>
   <path d="M1 36H839" stroke="#21262d"/>
   <circle cx="22" cy="18" r="5.5" fill="#ff5f57"/>
   <circle cx="42" cy="18" r="5.5" fill="#febc2e"/>
@@ -57,16 +57,13 @@
   <g class="r" style="animation-delay:4.15s">
     <text y="362"><tspan x="28" class="fg">quranhfz</tspan><tspan x="270" class="amber">Private</tspan><tspan x="380" class="fg">2026</tspan><tspan x="470" class="note">mushaf-first Quran reader and memorization</tspan></text>
   </g>
-  <g class="r" style="animation-delay:4.35s">
-    <text y="386"><tspan x="28" class="fg">lab2space</tspan><tspan x="270" class="amber">Private</tspan><tspan x="380" class="fg">2026</tspan><tspan x="470" class="note">show what you're building, at every stage</tspan></text>
-  </g>
   <g class="r" style="animation-delay:4.55s">
-    <text y="410"><tspan x="28" class="fg">safe-scanner</tspan><tspan x="270" class="amber">Private</tspan><tspan x="380" class="fg">2026</tspan><tspan x="470" class="note">checks a QR link before you open it</tspan></text>
+    <text y="386"><tspan x="28" class="fg">safe-scanner</tspan><tspan x="270" class="amber">Private</tspan><tspan x="380" class="fg">2026</tspan><tspan x="470" class="note">checks a QR link before you open it</tspan></text>
   </g>
   <g class="r" style="animation-delay:4.75s">
-    <text y="440"><tspan x="28" class="fg">curiosity</tspan><tspan x="270" class="ok">Running</tspan><tspan x="380" class="fg">always</tspan><tspan x="470" class="note">restarts: ∞</tspan></text>
+    <text y="416"><tspan x="28" class="fg">curiosity</tspan><tspan x="270" class="ok">Running</tspan><tspan x="380" class="fg">always</tspan><tspan x="470" class="note">restarts: ∞</tspan></text>
   </g>
   <g class="r" style="animation-delay:5.25s">
-    <text x="28" y="476"><tspan class="ok">$</tspan><tspan class="fg cur"> ▌</tspan></text>
+    <text x="28" y="452"><tspan class="ok">$</tspan><tspan class="fg cur"> ▌</tspan></text>
   </g>
 </svg>

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="kubectl get deployments -n shawaf. Running: gapscan, themuslimapp, interior-design-app, interview-prep-in-60, eval-track-tool, online-book-lib, smart-bookmark-chrome. Private builds: aqarcube, quranhfz, lab2space, safe-scanner. Curiosity: always running."/>
+  <img src="assets/terminal.svg" width="100%" alt="kubectl get deployments -n shawaf. Running: gapscan, themuslimapp, interior-design-app, interview-prep-in-60, eval-track-tool, online-book-lib, smart-bookmark-chrome. Private builds: aqarcube, quranhfz, safe-scanner. Curiosity: always running."/>
 </p>
 
 <p align="center">
