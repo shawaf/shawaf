@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Featured: gapscan, a free offline security scanner that shows which OWASP requirements your code misses, with proof. pip install gapscan.">
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset="0.85" stop-color="#3fb950" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="pane"><rect x="28" y="28" width="340" height="164" rx="8"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .ln { fill: #30363d } .kw { fill: #58a6ff; opacity: .55 } .st { fill: #d2a8ff; opacity: .5 }
+      .bad { fill: #ff7b72; animation: bad 4s ease-in-out infinite; }
+      @keyframes bad { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+      .beam { animation: sweep 4s ease-in-out infinite alternate; }
+      @keyframes sweep { from { transform: translateY(-40px) } to { transform: translateY(124px) } }
+      .chip { fill: #161b22; stroke: #30363d }
+      .chipt { fill: #9da7b3; font-size: 11px }
+      @media (prefers-reduced-motion: reduce) { .beam, .bad { animation: none } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="219" rx="12" fill="#0d1117" stroke="#238636"/>
+
+  <rect x="28" y="28" width="340" height="164" rx="8" fill="#010409" stroke="#21262d"/>
+  <g clip-path="url(#pane)">
+    <g>
+      <rect class="kw" x="44" y="46" width="46" height="8" rx="4"/><rect class="ln" x="98" y="46" width="120" height="8" rx="4"/>
+      <rect class="ln" x="60" y="66" width="90" height="8" rx="4"/><rect class="st" x="158" y="66" width="70" height="8" rx="4"/>
+      <rect class="bad" x="60" y="86" width="150" height="8" rx="4"/><rect class="bad" x="218" y="86" width="44" height="8" rx="4"/>
+      <rect class="ln" x="60" y="106" width="60" height="8" rx="4"/><rect class="kw" x="128" y="106" width="36" height="8" rx="4"/><rect class="ln" x="172" y="106" width="80" height="8" rx="4"/>
+      <rect class="ln" x="76" y="126" width="110" height="8" rx="4"/>
+      <rect class="bad" x="76" y="146" width="96" height="8" rx="4" style="animation-delay:-2s"/><rect class="bad" x="180" y="146" width="60" height="8" rx="4" style="animation-delay:-2s"/>
+      <rect class="kw" x="44" y="166" width="30" height="8" rx="4"/><rect class="ln" x="82" y="166" width="70" height="8" rx="4"/>
+    </g>
+    <g class="mono" font-size="10" font-weight="700" fill="#ff7b72">
+      <text x="282" y="94">GAP</text><text x="310" y="94" fill="#3fb950">+ proof</text>
+      <text x="282" y="154">GAP</text><text x="310" y="154" fill="#3fb950">+ proof</text>
+    </g>
+    <rect class="beam" x="28" y="28" width="340" height="42" fill="url(#beam)"/>
+  </g>
+
+  <text x="400" y="50" class="mono" font-size="10" letter-spacing="2" fill="#3fb950">NOW SHIPPING</text>
+  <text x="400" y="86" class="mono" font-size="30" font-weight="700" fill="#e6edf3">gapscan</text>
+  <text class="sans" font-size="14" fill="#c9d1d9">
+    <tspan x="400" y="112">The free, offline scanner that shows which OWASP</tspan>
+    <tspan x="400" y="131">requirements your code misses, with proof.</tspan>
+  </text>
+
+  <g class="mono">
+    <rect class="chip" x="400" y="146" width="92" height="22" rx="11"/><text class="chipt" x="446" y="161" text-anchor="middle">Top 10:2025</text>
+    <rect class="chip" x="500" y="146" width="72" height="22" rx="11"/><text class="chipt" x="536" y="161" text-anchor="middle">ASVS 5.0</text>
+    <rect class="chip" x="580" y="146" width="86" height="22" rx="11"/><text class="chipt" x="623" y="161" text-anchor="middle">API Top 10</text>
+    <rect class="chip" x="674" y="146" width="56" height="22" rx="11"/><text class="chipt" x="702" y="161" text-anchor="middle">MASVS</text>
+    <text x="400" y="194" font-size="13"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> pip install gapscan</tspan><tspan fill="#7d8590">   # runs fully offline</tspan></text>
+  </g>
+</svg>
